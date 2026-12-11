@@ -1,0 +1,29 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Tests
+/coverage
+
+# IDEs and editors
+/.idea
+/.vscode
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+.env.*.local
